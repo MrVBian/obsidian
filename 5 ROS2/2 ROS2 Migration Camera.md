@@ -43,21 +43,21 @@ Some of the problems with the ROS 1 approach were:
 
 ### SDF parameters
 
-| ROS 1 | ROS 2 |
-| ----- | ----- |
-| `imageTopicName` | `<ros><remapping>image_raw:=custom_image_raw</remapping></ros>` |
+| ROS 1                 | ROS 2                                                               |
+| --------------------- | ------------------------------------------------------------------- |
+| `imageTopicName`      | `<ros><remapping>image_raw:=custom_image_raw</remapping></ros>`     |
 | `cameraInfoTopicName` | `<ros><remapping>camera_info:=custom_camera_info</remapping></ros>` |
-| `robotNamespace` | ```<ros><namespace>my_namespace</namespace></ros>``` |
-| `cameraName` | `camera_name` |
-| `frameName` | `frame_name` |
-| `hackBaseline` | `hack_baseline` |
-| `autoDistortion` | :x: |
-| `distortionK1` | :x: |
-| `distortionK2` | :x: |
-| `distortionK3` | :x: |
-| `distortionT1` | :x: |
-| `distortionT2` | :x: |
-| `updateRate` | :x: |
+| `robotNamespace`      | ```<ros><namespace>my_namespace</namespace></ros>```                |
+| `cameraName`          | `camera_name`                                                       |
+| `frameName`           | `frame_name`                                                        |
+| `hackBaseline`        | `hack_baseline`                                                     |
+| `autoDistortion`      | :x:                                                                 |
+| `distortionK1`        | :x:                                                                 |
+| `distortionK2`        | :x:                                                                 |
+| `distortionK3`        | :x:                                                                 |
+| `distortionT1`        | :x:                                                                 |
+| `distortionT2`        | :x:                                                                 |
+| `updateRate`          | :x:                                                                 |
 
 ## gazebo_ros_camera
 
