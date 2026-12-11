@@ -33,6 +33,16 @@ systemctl --user status ip_monitor_startup.service
 systemctl --user stop ip_monitor_startup.service
 
 systemctl --user restart ip_monitor_startup.service
+
+
+# 取消自启，并立即停止
+systemctl --user disable --now ip_monitor_startup.service
+
+# 恢复自启，并立即启动
+systemctl --user enable --now ip_monitor_startup.service
+
+# 查看自启状态（enabled / disabled）
+systemctl --user is-enabled ip_monitor_startup.service
 ```
 # 监听IP脚本
 ```python
