@@ -1,0 +1,969 @@
+/*
+ * Obsidian 插件独立作用域 Token，仅作用于 .mkn-embed-root 与 .mkn-popover。
+ * 浅色默认与 .theme-dark 自动跟随 Obsidian 主题，强调色优先消费 --interactive-accent / --text-on-accent。
+ */
+.mkn-embed-root,
+.mkn-popover {
+  --qp-bg-app: #f3f4f6;
+  --qp-bg-panel: #ffffff;
+  --qp-bg-subpanel: #f4f5f7;
+  --qp-bg-control: #ffffff;
+  --qp-bg-control-hover: #eceef2;
+  --qp-stage-bg: #dfe3e9;
+  --qp-border-subtle: #e0e3e8;
+  --qp-border-default: #cbd2dc;
+  --qp-border-strong: #b9c1cd;
+  --qp-text-primary: #1c2330;
+  --qp-text-secondary: #4b5563;
+  --qp-text-tertiary: #7b8494;
+  --qp-text-on-accent: #ffffff;
+  --qp-accent-default: #2f5fa7;
+  --qp-accent-muted: #e4ecf8;
+  --qp-status-ready: #2e6b3f;
+  --qp-status-ready-bg: #e3f0e7;
+  --qp-status-warning: #8a4b08;
+  --qp-status-warning-bg: #fdebd3;
+  --qp-status-danger: #9b1c1c;
+  --qp-status-danger-bg: #fae6e6;
+
+  --mkn-accent: var(--interactive-accent, var(--qp-accent-default));
+  --mkn-on-accent: var(--text-on-accent, var(--qp-text-on-accent));
+  --mkn-accent-soft: color-mix(in srgb, var(--mkn-accent) 14%, var(--qp-bg-panel));
+}
+
+.theme-dark .mkn-embed-root,
+.theme-dark .mkn-popover {
+  --qp-bg-app: #1e1e1e;
+  --qp-bg-panel: #2a2a2a;
+  --qp-bg-subpanel: #242424;
+  --qp-bg-control: #323232;
+  --qp-bg-control-hover: #3d3d3d;
+  --qp-stage-bg: #151515;
+  --qp-border-subtle: #383838;
+  --qp-border-default: #4a4a4a;
+  --qp-border-strong: #666666;
+  --qp-text-primary: #e2e5ea;
+  --qp-text-secondary: #a8aeb8;
+  --qp-text-tertiary: #808691;
+  --qp-text-on-accent: #ffffff;
+  --qp-accent-default: #7aa7e8;
+  --qp-accent-muted: #24364f;
+  --qp-status-ready: #82ad8b;
+  --qp-status-ready-bg: #26382b;
+  --qp-status-warning: #e0b36b;
+  --qp-status-warning-bg: #423522;
+  --qp-status-danger: #e28989;
+  --qp-status-danger-bg: #462b2b;
+
+  --mkn-accent: var(--interactive-accent, var(--qp-accent-default));
+  --mkn-on-accent: var(--text-on-accent, var(--qp-text-on-accent));
+  --mkn-accent-soft: color-mix(in srgb, var(--mkn-accent) 18%, var(--qp-bg-panel));
+}
+
+/*
+ * Obsidian 嵌入键盘块样式（全部严格限定在 .mkn-embed-root / .mkn-popover 内，零硬编码色值，零毛玻璃）。
+ */
+.mkn-embed-root,
+.mkn-embed-root *,
+.mkn-embed-root *::before,
+.mkn-embed-root *::after,
+.mkn-popover,
+.mkn-popover *,
+.mkn-popover *::before,
+.mkn-popover *::after {
+  box-sizing: border-box;
+}
+
+.mkn-embed-root {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-bg-app);
+  color: var(--qp-text-primary);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.mkn-embed-root button,
+.mkn-popover button {
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+  box-shadow: none;
+  font-family: inherit;
+  line-height: 1.2;
+}
+
+.mkn-embed-root svg,
+.mkn-popover svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* 顶部留出右上角空间，避免遮挡 Obsidian 自带的悬浮“编辑这个区块”按钮 */
+.mkn-embed-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-right: 44px;
+}
+
+.mkn-embed-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mkn-embed-app-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--qp-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mkn-embed-count {
+  font-size: 12px;
+  color: var(--qp-text-secondary);
+  white-space: nowrap;
+}
+
+.mkn-embed-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Flex 搜索框容器：图标与输入框物理分列，彻底杜绝任何主题下的重叠 */
+.mkn-embed-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  width: 176px;
+  padding: 0 6px 0 8px;
+  border-radius: 7px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-control);
+}
+
+.mkn-embed-search-wrap:focus-within {
+  border-color: var(--mkn-accent);
+}
+
+.mkn-embed-search-icon {
+  color: var(--qp-text-tertiary);
+  pointer-events: none;
+}
+
+.mkn-embed-root input.mkn-embed-search-input {
+  flex: 1 1 0%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background-color: transparent;
+  color: var(--qp-text-primary);
+  font-size: 12px;
+  box-shadow: none;
+  outline: none;
+}
+
+.mkn-embed-root input.mkn-embed-search-input::placeholder {
+  color: var(--qp-text-tertiary);
+}
+
+.mkn-embed-root button.mkn-embed-search-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  color: var(--qp-text-tertiary);
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-search-clear:hover {
+  background-color: var(--qp-bg-control-hover);
+  color: var(--qp-text-primary);
+}
+
+.mkn-embed-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background-color: var(--mkn-accent-soft);
+  color: var(--mkn-accent);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mkn-embed-root button.mkn-embed-btn,
+.mkn-popover button.mkn-embed-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-control);
+  color: var(--qp-text-primary);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-btn:hover:not(:disabled),
+.mkn-popover button.mkn-embed-btn:hover:not(:disabled) {
+  background-color: var(--qp-bg-control-hover);
+  border-color: var(--mkn-accent);
+}
+
+.mkn-embed-root button.mkn-embed-btn-primary,
+.mkn-popover button.mkn-embed-btn-primary {
+  background-color: var(--mkn-accent);
+  border-color: var(--mkn-accent);
+  color: var(--mkn-on-accent);
+}
+
+.mkn-embed-root button.mkn-embed-btn-primary:hover:not(:disabled),
+.mkn-popover button.mkn-embed-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.mkn-embed-root button.mkn-embed-btn-danger,
+.mkn-popover button.mkn-embed-btn-danger {
+  background-color: var(--qp-bg-panel);
+  border-color: var(--qp-status-danger);
+  color: var(--qp-status-danger);
+}
+
+.mkn-embed-root button.mkn-embed-btn-danger:hover:not(:disabled),
+.mkn-popover button.mkn-embed-btn-danger:hover:not(:disabled) {
+  background-color: var(--qp-status-danger);
+  color: var(--mkn-on-accent);
+}
+
+.mkn-embed-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-bg-panel);
+  font-size: 12px;
+}
+
+.mkn-embed-detail-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mkn-embed-detail-shortcut {
+  color: var(--mkn-accent);
+  font-family: var(--font-monospace, Consolas, monospace);
+}
+
+.mkn-embed-detail-action {
+  font-weight: 600;
+  color: var(--qp-text-primary);
+}
+
+.mkn-embed-detail-note {
+  color: var(--qp-text-secondary);
+}
+
+.mkn-embed-root button.mkn-embed-icon-btn,
+.mkn-popover button.mkn-embed-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--qp-text-secondary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.mkn-embed-root button.mkn-embed-icon-btn:hover,
+.mkn-popover button.mkn-embed-icon-btn:hover {
+  background-color: var(--qp-bg-control-hover);
+  color: var(--qp-text-primary);
+}
+
+/* 轻量堆叠层：去掉卡片边框和标题底色，改用克制小标题 */
+.mkn-embed-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mkn-embed-layer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mkn-embed-root button.mkn-embed-layer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+  padding: 2px 2px;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  color: var(--qp-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-layer-heading:hover {
+  color: var(--qp-text-primary);
+}
+
+.mkn-embed-layer-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mkn-embed-match-count {
+  font-size: 11px;
+  color: var(--qp-status-warning);
+}
+
+.mkn-embed-stage {
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-stage-bg);
+}
+
+.mkn-embed-canvas {
+  position: relative;
+  width: 100%;
+  user-select: none;
+}
+
+.mkn-embed-key-slot {
+  position: absolute;
+  padding: 1.5px;
+}
+
+.mkn-embed-root button.mkn-embed-key {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  padding: 2px 3px;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-panel);
+  color: var(--qp-text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-key:hover:not(:disabled) {
+  border-color: var(--mkn-accent);
+}
+
+/* 已绑定键：使用 Obsidian --interactive-accent 填充，文字 --text-on-accent */
+.mkn-embed-root button.mkn-embed-key-bound {
+  border-color: var(--mkn-accent);
+  background-color: var(--mkn-accent);
+  color: var(--mkn-on-accent);
+}
+
+/* 当前层修饰键：同色描边 + 浅底，无“按住”文字 */
+.mkn-embed-root button.mkn-embed-key-held {
+  border-color: var(--mkn-accent);
+  background-color: var(--mkn-accent-soft);
+  color: var(--mkn-accent);
+  cursor: default;
+  opacity: 1;
+}
+
+.mkn-embed-root button.mkn-embed-key-highlighted {
+  outline: 2px solid var(--mkn-accent);
+  outline-offset: 1px;
+  z-index: 6;
+}
+
+.mkn-embed-root button.mkn-embed-key-match {
+  outline: 2px solid var(--qp-status-warning);
+  outline-offset: 1px;
+  z-index: 7;
+}
+
+/* 键名不得出现省略号，紧凑排布确保 PrtSc / ScrLk / Pause / Home / PgUp / PgDn / Menu 完整可读；支持设备级字体与防溢出自动缩放 */
+.mkn-embed-key-label {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--mkn-font-key-label, var(--font-monospace, Consolas, monospace));
+  font-size: clamp(7px, min(0.92vw, var(--mkn-size-key-label, 10px)), 13px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.mkn-embed-key-action {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--mkn-font-key-action, var(--font-interface, inherit));
+  font-size: clamp(8px, min(1vw, var(--mkn-size-key-action, 11px)), 13px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.mkn-embed-key-action-two-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1px;
+  text-align: center;
+  white-space: normal;
+  font-size: clamp(7px, min(0.92vw, var(--mkn-size-key-action, 10px)), 12px);
+  line-height: 1.1;
+}
+
+.mkn-embed-key-action-two-line > span {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 可滚动字体选择下拉菜单（替代不可滚动的原生 datalist） */
+.mkn-font-picker-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.mkn-font-picker-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  min-width: 210px;
+  max-height: 220px;
+  overflow-y: auto;
+  z-index: 1000;
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-primary);
+  box-shadow: var(--shadow-s);
+}
+
+.mkn-font-picker-menu-hidden {
+  display: none;
+}
+
+.mkn-font-picker-item-custom {
+  font-family: var(--mkn-item-font, inherit);
+}
+
+.mkn-size-input {
+  width: 64px;
+}
+
+/* 弹窗布局样式（严格通过 CSS 类控制，零静态 style 赋值） */
+.mkn-modal-wide {
+  width: min(960px, 92vw);
+  max-width: 92vw;
+}
+
+.mkn-modal-kle {
+  width: min(920px, 94vw);
+  max-width: 94vw;
+}
+
+.mkn-modal-medium {
+  width: min(640px, 92vw);
+  max-width: 92vw;
+}
+
+.mkn-modal-sub {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.mkn-modal-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.mkn-modal-flex-1 {
+  flex: 1;
+}
+
+.mkn-modal-mode-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mkn-modal-inline-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mkn-modal-layer-wrap {
+  margin-bottom: 14px;
+}
+
+.mkn-modal-mod-box {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.mkn-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.mkn-modal-full-input {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.mkn-modal-error {
+  color: var(--text-error);
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.mkn-modal-warn {
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.mkn-modal-warn-danger {
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--text-error);
+}
+
+.mkn-modal-list {
+  max-height: 120px;
+  overflow-y: auto;
+  margin: 6px 0;
+}
+
+.mkn-modal-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.mkn-modal-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.mkn-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mkn-modal-host {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+button.mkn-font-picker-item {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 5px;
+  background-color: transparent;
+  color: var(--text-normal);
+  font-size: 12px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+button.mkn-font-picker-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.mkn-font-picker-empty {
+  padding: 6px 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* 实时预览稳定渲染容器：仅鼠标移入面板内部时于右上角显现 </> 源码编辑按钮 */
+.mkn-live-widget-host {
+  position: relative;
+  margin: 6px 0;
+}
+
+.mkn-live-widget-host button.mkn-live-source-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 7px;
+  margin: 0;
+  border-radius: 6px;
+  border: 1px solid var(--qp-border-default);
+  background-color: var(--qp-bg-panel);
+  color: var(--qp-text-secondary);
+  font-family: var(--font-monospace, Consolas, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.14s ease, color 0.12s ease, border-color 0.12s ease;
+  box-shadow: none;
+}
+
+.mkn-live-widget-host:hover button.mkn-live-source-btn,
+.mkn-live-widget-host:focus-within button.mkn-live-source-btn {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mkn-live-widget-host button.mkn-live-source-btn:hover {
+  border-color: var(--mkn-accent);
+  color: var(--mkn-accent);
+}
+
+/* 本层快捷键列表：展示完整按键 + 完整操作名，点击高亮对应键 */
+.mkn-embed-layer-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 2px;
+}
+
+.mkn-embed-layer-list.mkn-embed-layer-list-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--mkn-list-cols, 2), minmax(0, 1fr));
+  gap: 6px 8px;
+}
+
+.mkn-embed-layer-list-grid button.mkn-embed-list-item {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  justify-content: flex-start;
+}
+
+.mkn-embed-layer-list-grid .mkn-embed-list-action {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mkn-embed-root button.mkn-embed-list-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-bg-panel);
+  color: var(--qp-text-primary);
+  font-family: var(--mkn-font-list, var(--font-interface, inherit));
+  font-size: var(--mkn-size-list, 12px);
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-list-item:hover {
+  border-color: var(--mkn-accent);
+  background-color: var(--qp-bg-control-hover);
+}
+
+.mkn-embed-root button.mkn-embed-list-item-active {
+  border-color: var(--mkn-accent);
+  background-color: var(--mkn-accent-soft);
+}
+
+.mkn-embed-list-key {
+  font-family: var(--font-monospace, Consolas, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--mkn-accent);
+  white-space: nowrap;
+}
+
+.mkn-embed-list-action {
+  color: var(--qp-text-primary);
+  font-weight: 500;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.mkn-embed-empty {
+  padding: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--qp-text-secondary);
+}
+
+.mkn-embed-error {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--qp-status-danger);
+  background-color: var(--qp-status-danger-bg);
+  color: var(--qp-status-danger);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.mkn-embed-error-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+/* Add-layer combo picker bar */
+.mkn-embed-add-layer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-bg-panel);
+  font-size: 12px;
+}
+
+.mkn-embed-root button.mkn-embed-mod-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-control);
+  color: var(--qp-text-primary);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.mkn-embed-root button.mkn-embed-mod-chip-active {
+  border-color: var(--mkn-accent);
+  background-color: var(--mkn-accent-soft);
+  color: var(--mkn-accent);
+  font-weight: 600;
+}
+
+/* KeyBindingPopover (Portal above/below key or Mobile Bottom Sheet) */
+.mkn-popover {
+  position: fixed;
+  z-index: 1200;
+  width: 288px;
+  max-width: calc(100vw - 16px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-panel);
+  color: var(--qp-text-primary);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.mkn-popover-sheet {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: auto;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 14px 14px 0 0;
+  border-bottom: 0;
+  padding: 16px;
+}
+
+.mkn-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mkn-popover-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--qp-text-primary);
+}
+
+.mkn-popover-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mkn-popover-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--qp-text-secondary);
+}
+
+.mkn-popover input.mkn-popover-input,
+.mkn-popover textarea.mkn-popover-textarea {
+  width: 100%;
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-control);
+  color: var(--qp-text-primary);
+  font-family: inherit;
+  font-size: 12px;
+  box-shadow: none;
+  outline: none;
+}
+
+.mkn-popover input.mkn-popover-input:focus,
+.mkn-popover textarea.mkn-popover-textarea:focus {
+  border-color: var(--mkn-accent);
+}
+
+.mkn-popover-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--qp-border-subtle);
+}
+
+.mkn-popover-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mkn-popover-alert {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--qp-status-warning);
+  background-color: var(--qp-status-warning-bg);
+  color: var(--qp-status-warning);
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mkn-popover-alert-danger {
+  border-color: var(--qp-status-danger);
+  background-color: var(--qp-status-danger-bg);
+  color: var(--qp-status-danger);
+}
+
+.mkn-popover-color-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.mkn-popover-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.mkn-popover-swatch {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+}
+
+.mkn-popover-swatch-active {
+  border-color: var(--qp-text-primary);
+  box-shadow: 0 0 0 2px var(--qp-bg-panel), 0 0 0 3.5px var(--mkn-accent);
+}
+
+.mkn-popover-color-input {
+  width: 22px;
+  height: 18px;
+  padding: 0;
+  border: 1px solid var(--qp-border-default);
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+}
