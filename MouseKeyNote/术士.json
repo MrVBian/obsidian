@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "app": "术士",
+  "layout": "mouse-12",
+  "bindings": [
+    {
+      "mods": [],
+      "code": "MouseSide1",
+      "action": "生命虹吸",
+      "note": "吸血DoT",
+      "category": "维持"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide2",
+      "action": "吸取法力",
+      "note": "抽蓝",
+      "category": "维持"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide3",
+      "action": "吸取灵魂",
+      "note": "回灵魂碎片",
+      "category": "维持"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide4",
+      "action": "死亡缠绕",
+      "note": "恐惧+自愈",
+      "category": "恐惧"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide5",
+      "action": "恐惧术",
+      "note": "1.5s读条",
+      "category": "恐惧"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide6",
+      "action": "恐惧嚎叫",
+      "note": "10码群恐",
+      "category": "恐惧"
+    },
+    {
+      "mods": [],
+      "code": "MouseWheelPress",
+      "action": "自动移动",
+      "note": "自动前进",
+      "category": "日常"
+    },
+    {
+      "mods": [],
+      "code": "MouseWheelLeft",
+      "action": "感知恶魔",
+      "note": "侦测恶魔",
+      "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "MouseWheelRight",
+      "action": "征服恶魔",
+      "note": "奴役恶魔",
+      "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide10",
+      "action": "恶魔技能",
+      "note": "恶魔：法术封锁/牺牲/诱惑/火焰之盾",
+      "category": "宏"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide11",
+      "action": "恶魔技能",
+      "note": "恶魔：吞噬魔法/吞噬暗影/安抚之吻",
+      "category": "宏"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide12",
+      "action": "信号",
+      "note": "",
+      "category": "日常"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide7",
+      "action": "魔息术",
+      "note": "水下呼吸",
+      "category": "状态"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide8",
+      "action": "防护结界",
+      "note": "暗影吸收盾",
+      "category": "状态"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide9",
+      "action": "坐骑",
+      "note": "地狱战马",
+      "category": "日常"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide1",
+      "action": "小鬼",
+      "note": "",
+      "category": "恶魔"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide2",
+      "action": "虚空行者",
+      "note": "",
+      "category": "恶魔"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide3",
+      "action": "地狱猎犬",
+      "note": "",
+      "category": "恶魔"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide4",
+      "action": "魅魔",
+      "note": "",
+      "category": "恶魔"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide5",
+      "action": "夜魔",
+      "note": "",
+      "category": "恶魔"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "MouseSide6",
+      "action": "地狱火",
+      "note": "",
+      "category": "恶魔"
+    }
+  ],
+  "categoryColors": {
+    "维持": "#16a34a",
+    "恐惧": "#4338ca",
+    "状态": "#2563eb",
+    "宏": "#9d174d",
+    "恶魔": "#7503da",
+    "日常": "#4d7c0f"
+  }
+}

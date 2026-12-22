@@ -146,7 +146,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 270.5
+    "width": 200
   },
   "right": {
     "id": "59b4bad9ad2c149a",
@@ -224,7 +224,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 264.699951171875
+    "width": 264.699951171875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -244,6 +245,10 @@
   },
   "active": "3493351a30ff2469",
   "lastOpenFiles": [
+    "KeyNote/术士.json",
+    "KeyNote",
+    "MouseKeyNote/术士.json",
+    "MouseKeyNote",
     "11 Other/Send IP Mail.md",
     "11 Other/Wow/术士.md",
     "8 Zme/2 ROS接口.md",
@@ -278,11 +283,7 @@
     "5 ROS2/5 Urdf Xacro Sdf.md",
     "5 ROS2/4 sw_urdf_exporter.md",
     "11 Other/YYSLS/济南探店.md",
-    "11 Other/YYSLS/3 娱乐玩法.md",
-    "Untitled.base",
     "8 Zme/遥操文档/assets/XRobotToolkit.png",
-    "8 Zme/遥操文档/远程遥操文档.pdf",
-    "8 Zme/遥操文档/遥操文档.pdf",
     "8 Zme/遥操文档/assets/4.png",
     "8 Zme/遥操文档/assets/3.png",
     "8 Zme/遥操文档/assets/c8295c10763ccf12cc67d3d62ba60ae3.png",

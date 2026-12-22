@@ -1,0 +1,11 @@
+{
+  "id": "mousekeynote",
+  "name": "MouseKeyNote",
+  "version": "0.2.8",
+  "minAppVersion": "1.6.6",
+  "description": "Visualize, edit, and export mouse shortcut maps with 12 side buttons, a five-button top view, and modifier layers.",
+  "author": "Mamekokwai",
+  "authorUrl": "https://github.com/Mamekokwai",
+  "fundingUrl": "https://ko-fi.com/nywerya",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "app": "术士",
+  "layout": "ansi-87",
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "暗影箭",
+      "note": "主力填充",
+      "category": "高频填充"
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "元素诅咒",
+      "note": "提高法伤",
+      "category": "诅咒"
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "虚弱诅咒",
+      "note": "降低物伤",
+      "category": "诅咒"
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "鲁莽诅咒",
+      "note": "降甲/防逃跑",
+      "category": "诅咒"
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "语言诅咒",
+      "note": "施法延长60%",
+      "category": "诅咒"
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "痛苦灾祸",
+      "note": "暗影DOT",
+      "category": "DOT"
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "腐蚀术",
+      "note": "瞬发暗影DOT",
+      "category": "DOT"
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "生命虹吸",
+      "note": "吸血DOT",
+      "category": "DOT"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "献祭",
+      "note": "DOT",
+      "category": "火焰"
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "折磨",
+      "note": "暗影增伤引导",
+      "category": "DOT"
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "献祭",
+      "note": "火焰DOT",
+      "category": "火焰"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "灵魂之火",
+      "note": "斩杀爆发",
+      "category": "火焰"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "灼热之痛",
+      "note": "单体填充",
+      "category": "火焰"
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "末日灾祸",
+      "note": "暗影DOT；死亡概率召末日守卫",
+      "category": "DOT"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "火焰之雨",
+      "note": "远程AOE",
+      "category": "火焰群体"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "灵魂石",
+      "note": "绑定灵魂石",
+      "category": "灵魂碎片宏"
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "疲劳诅咒",
+      "note": "减速30%",
+      "category": "诅咒"
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "生命分流",
+      "note": "回蓝",
+      "category": "高频填充"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "坐 / 站",
+      "note": "切换坐站",
+      "category": "日常"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "侦测隐形",
+      "note": "友方侦测隐形",
+      "category": "侦测"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "基尔罗格眼",
+      "note": "远程侦测隐形",
+      "category": "侦测"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "地狱烈焰",
+      "note": "近身AOE",
+      "category": "火焰群体"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "治疗石",
+      "note": "制造治疗石",
+      "category": "灵魂碎片宏"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "法术石",
+      "note": "制造法术石",
+      "category": "灵魂碎片宏"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "火焰石",
+      "note": "制造火焰石",
+      "category": "灵魂碎片宏"
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "末日仪式",
+      "note": "五人献祭",
+      "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "地狱火",
+      "note": "召唤地狱火",
+      "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "生命通道",
+      "note": "恶魔回血",
+      "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "放逐术",
+      "note": "放逐恶魔/元素",
+      "category": "恐惧"
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "一键保命",
+      "note": "有糖吃糖，没糖造糖(脱战)，没糖喝药",
+      "category": "宏"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "感知",
+      "note": "提高潜行侦测",
+      "category": "人族"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "生存意志",
+      "note": "移除昏迷效果",
+      "category": "人族"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "隐藏界面",
+      "note": "隐藏UI",
+      "category": "日常"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "角色面板",
+      "note": "打开角色面板",
+      "category": "日常"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "显 / 隐敌血",
+      "note": "显隐敌方血条",
+      "category": "日常"
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "火焰之雨",
+      "note": "远程AOE",
+      "category": "火焰群体"
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "地狱烈焰",
+      "note": "近身AOE",
+      "category": "火焰群体"
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "搓糖交易",
+      "note": "搓糖交易",
+      "category": "宏"
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "放糖交易",
+      "note": "放糖交易",
+      "category": "宏"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "召唤传送拉人",
+      "note": "开传送拉人",
+      "category": "拉人"
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "饰品技能",
+      "note": "使用多饰品",
+      "category": "宏"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "魔甲术",
+      "note": "护甲 / 续航",
+      "category": "状态"
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "召唤仪式",
+      "note": "召唤队友",
+      "category": "拉人"
+    }
+  ],
+  "categoryColors": {
+    "诅咒": "#4d7c0f",
+    "DOT": "#9333ea",
+    "火焰": "#dc2626",
+    "火焰群体": "#991b1b",
+    "高频填充": "#123d76",
+    "灵魂碎片宏": "#eab308",
+    "拉人": "#db2777",
+    "侦测": "#0891b2",
+    "维持": "#16a34a",
+    "恐惧": "#4338ca",
+    "状态": "#2563eb",
+    "宏": "#9d174d",
+    "恶魔": "#7503da",
+    "日常": "#4d7c0f"
+  }
+}
