@@ -47,24 +47,24 @@
     },
     {
       "mods": [],
-      "code": "MouseWheelPress",
-      "action": "自动移动",
-      "note": "自动前进",
+      "code": "MouseSide7",
+      "action": "魔息术",
+      "note": "水下呼吸",
+      "category": "状态"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide8",
+      "action": "防护结界",
+      "note": "暗影吸收盾",
+      "category": "状态"
+    },
+    {
+      "mods": [],
+      "code": "MouseSide9",
+      "action": "坐骑",
+      "note": "恐惧战马",
       "category": "日常"
-    },
-    {
-      "mods": [],
-      "code": "MouseWheelLeft",
-      "action": "感知恶魔",
-      "note": "侦测恶魔",
-      "category": "恶魔"
-    },
-    {
-      "mods": [],
-      "code": "MouseWheelRight",
-      "action": "征服恶魔",
-      "note": "奴役恶魔",
-      "category": "恶魔"
     },
     {
       "mods": [],
@@ -89,24 +89,24 @@
     },
     {
       "mods": [],
-      "code": "MouseSide7",
-      "action": "魔息术",
-      "note": "水下呼吸",
-      "category": "状态"
+      "code": "MouseWheelLeft",
+      "action": "感知恶魔",
+      "note": "侦测恶魔",
+      "category": "恶魔"
     },
     {
       "mods": [],
-      "code": "MouseSide8",
-      "action": "防护结界",
-      "note": "暗影吸收盾",
-      "category": "状态"
-    },
-    {
-      "mods": [],
-      "code": "MouseSide9",
-      "action": "坐骑",
-      "note": "恐惧战马",
+      "code": "MouseWheelPress",
+      "action": "自动移动",
+      "note": "自动前进",
       "category": "日常"
+    },
+    {
+      "mods": [],
+      "code": "MouseWheelRight",
+      "action": "征服恶魔",
+      "note": "奴役恶魔",
+      "category": "恶魔"
     },
     {
       "mods": [

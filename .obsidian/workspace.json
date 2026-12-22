@@ -45,12 +45,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "11 Other/Send IP Mail.md",
+                "file": "11 Other/Wow/术士.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Send IP Mail"
+              "title": "术士"
             }
           },
           {
@@ -68,21 +68,9 @@
               "icon": "lucide-file",
               "title": "17 Pico镜像"
             }
-          },
-          {
-            "id": "48488ae4c948e4ab",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "11 Other/Wow/assets/Pasted image 20261221114205.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261221114205"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -208,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "11 Other/Wow/assets/Pasted image 20261221114205.png",
+                "file": "11 Other/Wow/术士.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -240,17 +228,17 @@
       "html-server:Turn Http Server Off": false
     }
   },
-  "active": "48488ae4c948e4ab",
+  "active": "819b412fc76e52db",
   "lastOpenFiles": [
+    "11 Other/Send IP Mail.md",
+    "8 Zme/17 Pico镜像.md",
+    "11 Other/Wow/assets/Pasted image 20261221114205.png",
     "11 Other/Wow/assets/25268d75cd546a7be6be714a3fae8ef5.png",
     "11 Other/Wow/术士.md",
-    "11 Other/Wow/assets/Pasted image 20261221114205.png",
-    "8 Zme/17 Pico镜像.md",
     "KeyNote/术士.json",
     "KeyNote",
     "MouseKeyNote/术士.json",
     "MouseKeyNote",
-    "11 Other/Send IP Mail.md",
     "8 Zme/2 ROS接口.md",
     "MameKeyNote/术士.json",
     "MameKeyNote",
