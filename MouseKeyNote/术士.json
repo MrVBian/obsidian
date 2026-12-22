@@ -8,42 +8,42 @@
       "code": "MouseSide1",
       "action": "生命虹吸",
       "note": "吸血DoT",
-      "category": "维持"
+      "category": "持续引导"
     },
     {
       "mods": [],
       "code": "MouseSide2",
       "action": "吸取法力",
       "note": "抽蓝",
-      "category": "维持"
+      "category": "持续引导"
     },
     {
       "mods": [],
       "code": "MouseSide3",
       "action": "吸取灵魂",
       "note": "回灵魂碎片",
-      "category": "维持"
+      "category": "持续引导"
     },
     {
       "mods": [],
       "code": "MouseSide4",
       "action": "死亡缠绕",
-      "note": "恐惧+自愈",
-      "category": "恐惧"
+      "note": "恐惧控制+自愈",
+      "category": "恐惧控制"
     },
     {
       "mods": [],
       "code": "MouseSide5",
       "action": "恐惧术",
       "note": "1.5s读条",
-      "category": "恐惧"
+      "category": "恐惧控制"
     },
     {
       "mods": [],
       "code": "MouseSide6",
       "action": "恐惧嚎叫",
       "note": "10码群恐",
-      "category": "恐惧"
+      "category": "恐惧控制"
     },
     {
       "mods": [],
@@ -164,8 +164,8 @@
     }
   ],
   "categoryColors": {
-    "维持": "#16a34a",
-    "恐惧": "#4338ca",
+    "持续引导": "#16a34a",
+    "恐惧控制": "#4338ca",
     "状态": "#2563eb",
     "宏": "#9d174d",
     "恶魔": "#7503da",
