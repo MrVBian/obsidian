@@ -70,17 +70,15 @@
             }
           },
           {
-            "id": "3493351a30ff2469",
+            "id": "48488ae4c948e4ab",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "11 Other/Wow/术士.md",
-                "mode": "source",
-                "source": true
+                "file": "11 Other/Wow/assets/Pasted image 20261221114205.png"
               },
-              "icon": "lucide-file",
-              "title": "术士"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261221114205"
             }
           }
         ],
@@ -210,7 +208,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "11 Other/Wow/术士.md",
+                "file": "11 Other/Wow/assets/Pasted image 20261221114205.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -242,25 +240,25 @@
       "html-server:Turn Http Server Off": false
     }
   },
-  "active": "3493351a30ff2469",
+  "active": "48488ae4c948e4ab",
   "lastOpenFiles": [
+    "11 Other/Wow/assets/25268d75cd546a7be6be714a3fae8ef5.png",
+    "11 Other/Wow/术士.md",
+    "11 Other/Wow/assets/Pasted image 20261221114205.png",
+    "8 Zme/17 Pico镜像.md",
     "KeyNote/术士.json",
     "KeyNote",
     "MouseKeyNote/术士.json",
     "MouseKeyNote",
     "11 Other/Send IP Mail.md",
-    "11 Other/Wow/术士.md",
     "8 Zme/2 ROS接口.md",
     "MameKeyNote/术士.json",
     "MameKeyNote",
-    "8 Zme/17 Pico镜像.md",
-    "11 Other/Wow/assets/25268d75cd546a7be6be714a3fae8ef5.png",
     "8 Zme/0 数采/2 Grafana监控InfluxDB.md",
     "8 Zme/0 数采/1 InfluxDB安装.md",
     "8 Zme/13 松灵.md",
     "11 Other/HomeAssistant/启动脚本.md",
     "11 Other/HomeAssistant/部署环境.md",
-    "11 Other/Wow/assets/Pasted image 20261221114205.png",
     "11 Other/Wow/assets",
     "11 Other/Wow/恐惧战马.md",
     "8 Zme/18 更新服务器.md",
@@ -269,7 +267,6 @@
     "8 Zme/14 遥操部署.md",
     "11 Other/Gitlab/1 安装配置.md",
     "11 Other/YYSLS/map/迷宫全路径.pdf",
-    "11 Other/YYSLS/map/无向图单源最短路径(12层迷宫).pdf",
     "8 Zme/14 遥操调试.md",
     "8 Zme/机器人.md",
     "8 Zme/12 XR.md",
