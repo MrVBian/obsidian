@@ -107,68 +107,14 @@
       "action": "征服恶魔",
       "note": "奴役恶魔",
       "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide1",
-      "action": "小鬼",
-      "note": "",
-      "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide2",
-      "action": "虚空行者",
-      "note": "",
-      "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide3",
-      "action": "地狱猎犬",
-      "note": "",
-      "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide4",
-      "action": "魅魔",
-      "note": "",
-      "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide5",
-      "action": "夜魔",
-      "note": "",
-      "category": "恶魔"
-    },
-    {
-      "mods": [
-        "Alt"
-      ],
-      "code": "MouseSide6",
-      "action": "地狱火",
-      "note": "",
-      "category": "恶魔"
     }
   ],
   "categoryColors": {
     "持续引导": "#16a34a",
     "恐惧控制": "#4338ca",
     "状态": "#2563eb",
-    "宏": "#9d174d",
-    "恶魔": "#7503da",
+    "宏": "#ea580c",
+    "恶魔": "#6b1048",
     "日常": "#4d7c0f"
   }
 }

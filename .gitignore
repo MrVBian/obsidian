@@ -1,20 +1,41 @@
-﻿# Obsidian 特定忽略规则
-.obsidian/cache/
-.obsidian/workspace.json
-.obsidian/backups/
-.obsidian/trash.json
-.obsidian/hotkeys-leader.json
-.obsidian/.git
-.obsidian/.sr-tmp-hashes
-.obsidian/*.session
-.obsidian/*.lock
-.obsidian/*.log
-.obsidian/*.bak
+﻿# ==============================
+# Obsidian 工作区状态
+# ==============================
 
-.obsidian/app.json
-.obsidian/appearance.json
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/workspaces.json
 
-# 通用忽略规则
+# ==============================
+# Obsidian 回收站
+# ==============================
+
+/.trash/
+
+# ==============================
+# Windows 系统文件
+# ==============================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==============================
+# macOS 系统文件
+# ==============================
+
 .DS_Store
-*.tmp
-*.swp
+.AppleDouble
+._*
+
+# ==============================
+# 可选：各电脑独立设置 Git 插件
+# ==============================
+
+# /.obsidian/plugins/obsidian-git/data.json
+
+# ==============================
+# 可选：忽略包含敏感信息的插件配置
+# ==============================
+
+# /.obsidian/plugins/插件ID/data.json
