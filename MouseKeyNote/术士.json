@@ -116,5 +116,7 @@
     "宏": "#ea580c",
     "恶魔": "#6b1048",
     "日常": "#4d7c0f"
-  }
+  },
+  "mouseSideButtonCount": 12,
+  "mouseRightSideButtonCount": 0
 }

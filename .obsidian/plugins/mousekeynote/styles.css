@@ -25,6 +25,19 @@
   --qp-status-warning-bg: #fdebd3;
   --qp-status-danger: #9b1c1c;
   --qp-status-danger-bg: #fae6e6;
+  --qp-reorder-gap: 6px;
+  --qp-reorder-padding: 8px;
+  --qp-reorder-radius: 8px;
+  --qp-reorder-width: 22rem;
+  --qp-reorder-list-height: 15rem;
+  --qp-reorder-control-size: 2rem;
+  --qp-keycap-corner-gap: 0.15em;
+  --qp-combo-gap: 6px;
+  --qp-combo-control-height: 28px;
+  --qp-combo-control-radius: 7px;
+  --qp-combo-control-padding: 8px;
+  --qp-combo-control-font-size: 12px;
+  --qp-mouse-side-heading-size: 11px;
 
   --mousekeynote-accent: var(--interactive-accent, var(--qp-accent-default));
   --mousekeynote-on-accent: var(--text-on-accent, var(--qp-text-on-accent));
@@ -141,6 +154,73 @@
   align-items: center;
   gap: 6px;
 }
+
+.mousekeynote-layer-order {
+  display: flex;
+  flex-direction: column;
+  gap: var(--qp-reorder-gap);
+  width: min(100%, var(--qp-reorder-width));
+  padding: var(--qp-reorder-padding);
+  border-radius: var(--qp-reorder-radius);
+  border: 1px solid var(--qp-border-subtle);
+  background-color: var(--qp-bg-panel);
+}
+
+.mousekeynote-layer-order-heading,
+.mousekeynote-layer-order-actions,
+.mousekeynote-layer-order-row {
+  display: flex;
+  align-items: center;
+  gap: var(--qp-reorder-gap);
+}
+
+.mousekeynote-layer-order-heading { justify-content: space-between; }
+.mousekeynote-layer-order-actions { justify-content: flex-end; }
+
+.mousekeynote-embed-root ol.mousekeynote-layer-order-list {
+  max-height: var(--qp-reorder-list-height);
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mousekeynote-layer-order-row {
+  border-radius: var(--qp-reorder-radius);
+  background-color: var(--qp-bg-subpanel);
+}
+
+.mousekeynote-layer-order-row + .mousekeynote-layer-order-row { margin-top: var(--qp-reorder-gap); }
+.mousekeynote-layer-order-row[data-dragging="true"] { background-color: var(--qp-accent-muted); }
+
+.mousekeynote-layer-order-grip {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--qp-reorder-control-size);
+  align-self: stretch;
+  color: var(--qp-text-secondary);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.mousekeynote-layer-order-row[data-dragging="true"] .mousekeynote-layer-order-grip { cursor: grabbing; }
+
+.mousekeynote-layer-order-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mousekeynote-embed-root .mousekeynote-layer-order-row button.mousekeynote-embed-btn {
+  flex: 0 0 var(--qp-reorder-control-size);
+  height: var(--qp-reorder-control-size);
+  padding: 0;
+}
+
+.mousekeynote-embed-root .mousekeynote-layer-order-row button:disabled { opacity: 0.45; }
 
 /* Flex 搜索框容器：图标与输入框物理分列，彻底杜绝任何主题下的重叠 */
 .mousekeynote-embed-search-wrap {
@@ -391,6 +471,18 @@
   stroke: var(--qp-border-strong);
 }
 
+.mousekeynote-side-heading {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--qp-text-secondary);
+  font-size: var(--qp-mouse-side-heading-size);
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 .mousekeynote-embed-root button.mousekeynote-embed-key {
   display: flex;
   flex-direction: column;
@@ -441,9 +533,18 @@
 }
 
 /* 键名不得出现省略号，紧凑排布确保 PrtSc / ScrLk / Pause / Home / PgUp / PgDn / Menu 完整可读；支持设备级字体与防溢出自动缩放 */
-.mousekeynote-embed-key-label {
+.mousekeynote-embed-key-corners {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--qp-keycap-corner-gap);
+  min-width: 0;
+}
+
+.mousekeynote-embed-key-label,
+.mousekeynote-embed-key-marker {
   display: block;
-  width: 100%;
+  max-width: 100%;
   overflow: hidden;
   white-space: nowrap;
   font-family: var(--mousekeynote-font-key-label, var(--font-monospace, Consolas, monospace));
@@ -451,6 +552,17 @@
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.1;
+}
+
+.mousekeynote-embed-key-label { flex: 0 0 auto; }
+.mousekeynote-embed-key-marker {
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.mousekeynote-embed-detail-marker {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .mousekeynote-embed-key-action {
@@ -868,6 +980,36 @@ button.mousekeynote-font-picker-item:hover {
 }
 
 /* Add-layer combo picker bar */
+.mousekeynote-add-layer {
+  margin-top: var(--qp-combo-gap);
+}
+
+.mousekeynote-layer-word {
+  display: flex;
+  align-items: center;
+  gap: var(--qp-combo-gap);
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.mousekeynote-embed-root input.mousekeynote-layer-word-input {
+  flex: 1;
+  width: 14ch;
+  min-width: 0;
+  height: var(--qp-combo-control-height);
+  padding: 0 var(--qp-combo-control-padding);
+  border-radius: var(--qp-combo-control-radius);
+  border: 1px solid var(--qp-border-strong);
+  background-color: var(--qp-bg-control);
+  color: var(--qp-text-primary);
+  font-size: var(--qp-combo-control-font-size);
+}
+
+.mousekeynote-embed-root input.mousekeynote-layer-word-input:focus-visible {
+  outline: 1px solid var(--mousekeynote-accent);
+}
+
 .mousekeynote-embed-add-layer-bar {
   display: flex;
   flex-wrap: wrap;
