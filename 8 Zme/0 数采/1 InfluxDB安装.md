@@ -224,6 +224,10 @@ WantedBy=default.target
 cd data_collect
 colcon build
 
+source /home/zme/ros2_humble_release/install/setup.bash
+colcon build --cmake-clean-cache \
+  --cmake-args -DPython3_EXECUTABLE=/usr/bin/python3
+
 sudo chmod +x start.sh
 
 sudo systemctl daemon-reload
