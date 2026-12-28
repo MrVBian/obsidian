@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "术士",
+      "path": "11 Other/Wow/术士.md"
+    },
+    {
+      "basename": "18 更新服务器",
+      "path": "8 Zme/18 更新服务器.md"
+    },
+    {
       "basename": "6 Isaac",
       "path": "9 未来不远/6 Isaac.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "Pasted image 20240716183408",
       "path": "5 ROS2/assets/Pasted image 20240716183408.png"
-    },
-    {
-      "basename": "Pasted image 20240607101050",
-      "path": "5 ROS2/assets/Pasted image 20240607101050.png"
-    },
-    {
-      "basename": "Pasted image 20240607101013",
-      "path": "5 ROS2/assets/Pasted image 20240607101013.png"
     }
   ],
   "omittedPaths": [],
