@@ -62,7 +62,7 @@
             }
           },
           {
-            "id": "87b72301b32b9c86",
+            "id": "d20cf9656aa7235e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -244,26 +244,29 @@
       "bases:新建数据库": false,
       "obsidian-excalidraw-plugin:新建绘图文件": false,
       "html-server:Turn Http Server On": false,
-      "html-server:Turn Http Server Off": false
+      "html-server:Turn Http Server Off": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "c02909006a395554",
   "lastOpenFiles": [
-    "11 Other/Wow/assets/Pasted image 20261228200845.png",
-    "8 Zme/18 更新服务器.md",
+    "8 Zme/17 Pico镜像.md",
     "11 Other/Wow/术士.md",
+    "8 Zme/18 更新服务器.md",
+    "MouseKeyNote/恶魔术士.json",
+    "KeyNote/恶魔术士.json",
+    "11 Other/Wow/assets/Pasted image 20261228200845.png",
     "11 Other/Wow/联盟五人本任务分布.md",
     "11 Other/Wow/assets/25268d75cd546a7be6be714a3fae8ef5.png",
     "11 Other/Wow/assets/Pasted image 20261221114205.png",
-    "8 Zme/17 Pico镜像.md",
     "8 Zme/0 数采/1 InfluxDB安装.md",
     "8 Zme/0 数采/2 Grafana监控InfluxDB.md",
     "8 Zme/0 数采/3 Grafana使用手册.md",
     "11 Other/Typora.md",
     "11 Other/Send IP Mail.md",
-    "KeyNote/术士.json",
+    "KeyNote/痛苦术士.json",
     "KeyNote",
-    "MouseKeyNote/术士.json",
+    "MouseKeyNote/痛苦术士.json",
     "MouseKeyNote",
     "8 Zme/2 ROS接口.md",
     "MameKeyNote/术士.json",
@@ -274,10 +277,8 @@
     "11 Other/Wow/assets",
     "11 Other/Wow/恐惧战马.md",
     "11 Other/Wow 1",
-    "11 Other/Wow",
     "8 Zme/14 遥操部署.md",
     "11 Other/Gitlab/1 安装配置.md",
-    "11 Other/YYSLS/map/迷宫全路径.pdf",
     "8 Zme/14 遥操调试.md",
     "8 Zme/机器人.md",
     "8 Zme/12 XR.md",
@@ -294,7 +295,6 @@
     "8 Zme/遥操文档/assets/Pico遥操使用文档.jpg",
     "8 Zme/遥操文档/assets/7c1101c921ca16697c8b2f113d85b93f.jpg",
     "11 Other/Gitlab/imgs/303.png",
-    "11 Other/Gitlab/imgs/401.png",
     "Excalidraw/Untitled.canvas",
     "Untitled.canvas"
   ]

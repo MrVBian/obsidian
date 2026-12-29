@@ -107,6 +107,14 @@
       "action": "征服恶魔",
       "note": "奴役恶魔",
       "category": "恶魔"
+    },
+    {
+      "mods": [],
+      "code": "MouseRight",
+      "action": "恶魔移动",
+      "note": "控制恶魔移动",
+      "category": "恶魔",
+      "marker": "Ctrl"
     }
   ],
   "categoryColors": {

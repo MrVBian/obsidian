@@ -5,6 +5,10 @@
       "path": "11 Other/Wow/术士.md"
     },
     {
+      "basename": "17 Pico镜像",
+      "path": "8 Zme/17 Pico镜像.md"
+    },
+    {
       "basename": "18 更新服务器",
       "path": "8 Zme/18 更新服务器.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "基于pytorch_kinematics机械臂可达性",
       "path": "4 ROS1/基于pytorch_kinematics机械臂可达性.md"
-    },
-    {
-      "basename": "Pasted image 20240716183408",
-      "path": "5 ROS2/assets/Pasted image 20240716183408.png"
     }
   ],
   "omittedPaths": [],
