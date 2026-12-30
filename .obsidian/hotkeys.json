@@ -6,5 +6,23 @@
       ],
       "key": "I"
     }
+  ],
+  "open-in-terminal:open-terminal": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "T"
+    }
+  ],
+  "open-in-terminal:git-pull": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "P"
+    }
   ]
 }

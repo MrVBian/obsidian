@@ -71,5 +71,4 @@ xrctl restart all
 
 git clone --depth 1 --branch x64 --single-branch \
   git@gitlab.weilaibuyuan.com:teleocontrol/pico_tele_zme_x86.git /src/projects
-
 ```
