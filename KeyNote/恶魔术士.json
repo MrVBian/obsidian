@@ -160,9 +160,9 @@
     {
       "mods": [],
       "code": "KeyV",
-      "action": "放糖交易",
-      "note": "放糖交易",
-      "category": "宏"
+      "action": "宠物轮盘",
+      "note": "PetPing",
+      "category": "恶魔"
     },
     {
       "mods": [
